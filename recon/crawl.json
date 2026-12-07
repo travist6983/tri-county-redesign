@@ -1,0 +1,1406 @@
+{
+  "site": "https://www.tricountyaquatics.com",
+  "crawledAt": "2026-12-07T17:45:20.188Z",
+  "pages": {
+    "home": {
+      "url": "https://www.tricountyaquatics.com/",
+      "meta": {
+        "title": "Tri-County Aquatics™ Inc. | Pond & Lake Management Services & Supplies",
+        "description": "Professional pond and lake management services. With over 20 years of industry experience, we have the proven solutions to create the perfect pond.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "website",
+          "og:title": "Tri-County Aquatics™ Inc. | Pond & Lake Management Services & Supplies",
+          "og:description": "Professional pond and lake management services. With over 20 years of industry experience, we have the proven solutions to create the perfect pond.",
+          "og:url": "https://www.tricountyaquatics.com/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2021-06-13T20:50:56+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [
+        {
+          "index": 0,
+          "classes": "et_pb_section et_pb_section_0 et_pb_fullwidth_section et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(255, 255, 255)",
+          "blocks": [
+            {
+              "type": "h1",
+              "text": "Proven Solutions For All Your Pond, Lake and Vegetation Management Needs.",
+              "html": "Proven Solutions For All Your Pond, Lake and Vegetation Management Needs."
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "classes": "et_pb_section et_pb_section_1 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(248, 251, 254)",
+          "blocks": [
+            {
+              "type": "button",
+              "text": "View Services",
+              "href": "https://tricountyaquatics.com/?page_id=166"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "classes": "et_pb_section et_pb_section_2 et_pb_fullwidth_section et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(255, 255, 255)",
+          "blocks": []
+        },
+        {
+          "index": 3,
+          "classes": "et_pb_section et_pb_section_3 et_pb_with_background et_section_regular et_pb_section_sticky et_pb_section_sticky_mobile et_had_animation",
+          "bg": "url(\"https://tricountyaquatics.com/wp-content/uploads/2018/04/geometric-bg-overlay-02.jpg\"), linear-gradient(135deg, rgb(83, 160, 253) 0%, rgb(65, 97, 212) 100%)",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "blocks": [
+            {
+              "type": "img",
+              "src": "https://tricountyaquatics.com/wp-content/uploads/2018/11/Organizations.jpg",
+              "alt": "",
+              "w": 1440,
+              "h": 148
+            }
+          ]
+        },
+        {
+          "index": 4,
+          "classes": "et_pb_section et_pb_section_4 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(32, 35, 50)",
+          "blocks": [
+            {
+              "type": "h2",
+              "text": "Ready To Get Started?",
+              "html": "Ready To Get Started?"
+            },
+            {
+              "type": "button",
+              "text": "CONTACT US TODAY",
+              "href": "https://www.tricountyaquatics.com/contact-us/"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "text": "Designed by Elegant Themes | Powered by WordPress",
+        "links": [
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "https://www.tricountyaquatics.com/feed/"
+          },
+          {
+            "text": "Elegant Themes",
+            "title": "Premium WordPress Themes",
+            "cls": "",
+            "href": "http://www.elegantthemes.com"
+          },
+          {
+            "text": "WordPress",
+            "title": "",
+            "cls": "",
+            "href": "http://www.wordpress.org"
+          }
+        ]
+      }
+    },
+    "services": {
+      "url": "https://www.tricountyaquatics.com/services/",
+      "meta": {
+        "title": "Professional Pond & Lake Management Services | Tri-County Aquatics™ Inc.",
+        "description": "Tri-County Aquatics™ is a full service pond & lake management company, offering proven solutions to create a clean and clear aquatic environment.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "Professional Pond & Lake Management Services | Tri-County Aquatics™ Inc.",
+          "og:description": "Tri-County Aquatics™ is a full service pond & lake management company, offering proven solutions to create a clean and clear aquatic environment.",
+          "og:url": "https://www.tricountyaquatics.com/services/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2019-05-08T12:11:02+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "footer": null
+    },
+    "about-us": {
+      "url": "https://www.tricountyaquatics.com/about-us/",
+      "meta": {
+        "title": "About Us | Tri-County Aquatics™ Inc.",
+        "description": "We are a full service pond, lake and land management company. Specializing in proven solutions for all your pond and lake management needs.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "About Us | Tri-County Aquatics™ Inc.",
+          "og:description": "We are a full service pond, lake and land management company. Specializing in proven solutions for all your pond and lake management needs.",
+          "og:url": "https://www.tricountyaquatics.com/about-us/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2023-01-31T18:20:06+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [
+        {
+          "index": 0,
+          "classes": "et_pb_section et_pb_section_0 et_pb_with_background et_section_regular et_had_animation",
+          "bg": "url(\"https://tricountyaquatics.com/wp-content/uploads/2018/04/geometric-bg-overlay-01.jpg\"), linear-gradient(135deg, rgb(12, 113, 195) 0%, rgb(4, 226, 212) 100%)",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "blocks": [
+            {
+              "type": "h1",
+              "text": "About Us",
+              "html": "About Us"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "classes": "et_pb_section et_pb_section_1 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(248, 251, 254)",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics is a full service pond, lake and land management company, serving all of Michigan. Specializing in superior pest management programs for our client’s needs. We develop specific management programs to control nuisance aquatic vegetation, weeds and algae, non-native invasive weeds as well as terrestrial vegetation that is found in a variety of settings. Maintaining properties from small backyard farm ponds, inland lakes, canals, marinas, wetlands & marshes as well as road and trail right-of-ways. Tri-County Aquatics’ goal is to create an effective management program designed to your specific needs.",
+              "html": "Tri-County Aquatics is a full service pond, lake and land management company, serving all of Michigan. Specializing in superior pest management programs for our client’s needs. We develop specific management programs to control nuisance aquatic vegetation, weeds and algae, non-native invasive weeds as well as terrestrial vegetation that is found in a variety of settings. Maintaining properties from small backyard farm ponds, inland lakes, canals, marinas, wetlands &amp; marshes as well as road and trail right-of-ways. Tri-County Aquatics’ goal is to create an effective management program designed to your specific needs."
+            },
+            {
+              "type": "p",
+              "text": "We are licensed through the Michigan Department of Agriculture and fully insured and bonded. All of our employees are certified through the state of Michigan and have many years of experience in the pest management industry. With over 20 plus years of industry experience we have the knowledge, expertise, and proven solutions to obtain your management goals.",
+              "html": "We are licensed through the Michigan Department of Agriculture and fully insured and bonded. All of our employees are certified through the state of Michigan and have many years of experience in the pest management industry. With over 20 plus years of industry experience we have the knowledge, expertise, and proven solutions to obtain your management goals."
+            },
+            {
+              "type": "img",
+              "src": "https://tricountyaquatics.com/wp-content/uploads/2018/05/20066690_485027821843483_1901631920316350464_n.jpg",
+              "alt": "",
+              "w": 1080,
+              "h": 1080
+            },
+            {
+              "type": "h2",
+              "text": "Tri-County Aquatics™ services include, but are not limited to:",
+              "html": "Tri-County Aquatics™ services include, but are not limited to:"
+            },
+            {
+              "type": "h4",
+              "text": "Pond & Lake Management",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=aquatic-vegetation-control\">Pond &amp; Lake Management</a>",
+              "links": [
+                {
+                  "text": "Pond & Lake Management",
+                  "href": "https://tricountyaquatics.com/?project=aquatic-vegetation-control"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics offers multiple management options, individually customized to each clients specific needs pertaining to the control of nuisance aquatic vegetation in lakes, farm ponds, retention/detention ponds, canals, marinas and many other waterways.",
+              "html": "Tri-County Aquatics offers multiple management options, individually customized to each clients specific needs pertaining to the control of nuisance aquatic vegetation in lakes, farm ponds, retention/detention ponds, canals, marinas and many other waterways."
+            },
+            {
+              "type": "h4",
+              "text": "Aeration Systems (sales, service, and installations)",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=aeration-systems\">Aeration Systems (sales, service, and installations)</a>",
+              "links": [
+                {
+                  "text": "Aeration Systems (sales, service, and installations)",
+                  "href": "https://tricountyaquatics.com/?project=aeration-systems"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics has been selling, installing, servicing and using water aeration as a management tool for many years.",
+              "html": "Tri-County Aquatics has been selling, installing, servicing and using water aeration as a management tool for many years."
+            },
+            {
+              "type": "h4",
+              "text": "Floating Fountains (sales, service, and installations)",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=floating-fountains\">Floating Fountains (sales, service, and installations)</a>",
+              "links": [
+                {
+                  "text": "Floating Fountains (sales, service, and installations)",
+                  "href": "https://tricountyaquatics.com/?project=floating-fountains"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Floating fountains are a great addition to any waterway. They are aesthetically appealing and are a great source of water aeration.",
+              "html": "Floating fountains are a great addition to any waterway. They are aesthetically appealing and are a great source of water aeration."
+            },
+            {
+              "type": "h4",
+              "text": "Aquatic Vegetation Mowing",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=aquatic-mowing\">Aquatic Vegetation Mowing</a>",
+              "links": [
+                {
+                  "text": "Aquatic Vegetation Mowing",
+                  "href": "https://tricountyaquatics.com/?project=aquatic-mowing"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "We have the ability to access wet or soft soil areas, such as ditch lines, retention & detention ponds and wetland or marsh areas, with little ground disruption to control excessive vegetation.",
+              "html": "We have the ability to access wet or soft soil areas, such as ditch lines, retention &amp; detention ponds and wetland or marsh areas, with little ground disruption to control excessive vegetation."
+            },
+            {
+              "type": "h4",
+              "text": "Invasive Vegetation Control",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control\">Invasive Vegetation Control</a>",
+              "links": [
+                {
+                  "text": "Invasive Vegetation Control",
+                  "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics is on the forefront of successful integration of effective vegetation management programs. We consistently work directly with entities that range from private landowners, land managers, local municipalities and state agencies to control invasive vegetation.",
+              "html": "Tri-County Aquatics is on the forefront of successful integration of effective vegetation management programs. We consistently work directly with entities that range from private landowners, land managers, local municipalities and state agencies to control invasive vegetation."
+            },
+            {
+              "type": "h4",
+              "text": "Aerial Surveys & Mapping",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=aerial-surveys-mapping\">Aerial Surveys &amp; Mapping</a>",
+              "links": [
+                {
+                  "text": "Aerial Surveys & Mapping",
+                  "href": "https://tricountyaquatics.com/?project=aerial-surveys-mapping"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Using drone technology we are able to get a bird’s eye view of treatment sites. This aids in properly identifying target plant species, which creates an accurate assessment for the proper control of nuisance vegetation.",
+              "html": "Using drone technology we are able to get a bird’s eye view of treatment sites. This aids in properly identifying target plant species, which creates an accurate assessment for the proper control of nuisance vegetation."
+            },
+            {
+              "type": "h4",
+              "text": "Fountain Maintenance Services",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control\">Fountain Maintenance Services</a>",
+              "links": [
+                {
+                  "text": "Fountain Maintenance Services",
+                  "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics not only offers waterway management solutions, but also a wide range of equipment management services. This includes sales, installation, removal, summer and winter maintenance programs, cleaning, storage and full service repairs.",
+              "html": "Tri-County Aquatics not only offers waterway management solutions, but also a wide range of equipment management services. This includes sales, installation, removal, summer and winter maintenance programs, cleaning, storage and full service repairs."
+            },
+            {
+              "type": "h4",
+              "text": "Service Equipment",
+              "html": "<a href=\"https://tricountyaquatics.com/?project=water-quality-testing\">Service Equipment</a>",
+              "links": [
+                {
+                  "text": "Service Equipment",
+                  "href": "https://tricountyaquatics.com/?project=water-quality-testing"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Tri-County Aquatics continually makes investments in top of the line equipment, training and education. This enables us to consistently offer the most effective and efficient management programs to our customers.",
+              "html": "Tri-County Aquatics continually makes investments in top of the line equipment, training and education. This enables us to consistently offer the most effective and efficient management programs to our customers."
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "classes": "et_pb_section et_pb_section_3 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(32, 35, 50)",
+          "blocks": [
+            {
+              "type": "h2",
+              "text": "Ready To Get Started?",
+              "html": "Ready To Get Started?"
+            },
+            {
+              "type": "button",
+              "text": "CONTACT US TODAY",
+              "href": "https://www.tricountyaquatics.com/contact-us/"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "text": "Designed by Elegant Themes | Powered by WordPress",
+        "links": [
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "https://www.tricountyaquatics.com/feed/"
+          },
+          {
+            "text": "Elegant Themes",
+            "title": "Premium WordPress Themes",
+            "cls": "",
+            "href": "http://www.elegantthemes.com"
+          },
+          {
+            "text": "WordPress",
+            "title": "",
+            "cls": "",
+            "href": "http://www.wordpress.org"
+          }
+        ]
+      }
+    },
+    "contact-us": {
+      "url": "https://www.tricountyaquatics.com/contact-us/",
+      "meta": {
+        "title": "Contact Tri-County Aquatics™ Inc.",
+        "description": "For questions regarding services for your pond or lake management needs, contact us today. Serving Michigan for over 22 years.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "Contact Tri-County Aquatics™ Inc.",
+          "og:description": "For questions regarding services for your pond or lake management needs, contact us today. Serving Michigan for over 22 years.",
+          "og:url": "https://www.tricountyaquatics.com/contact-us/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2026-04-12T15:12:38+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [
+        {
+          "index": 0,
+          "classes": "et_pb_section et_pb_section_0 et_pb_with_background et_section_regular et_had_animation",
+          "bg": "url(\"https://tricountyaquatics.com/wp-content/uploads/2018/04/geometric-bg-overlay-01.jpg\"), linear-gradient(135deg, rgb(12, 113, 195) 0%, rgb(4, 226, 212) 100%)",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "blocks": [
+            {
+              "type": "h1",
+              "text": "Contact Us",
+              "html": "Contact Us"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "classes": "et_pb_section et_pb_section_1 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(248, 251, 254)",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Tri-County Aquatics™, Inc.",
+              "html": "Tri-County Aquatics™, Inc."
+            },
+            {
+              "type": "p",
+              "text": "Pond & Lake Management",
+              "html": "Pond &amp; Lake Management"
+            },
+            {
+              "type": "p",
+              "text": "P.O. Box 173, Washington, MI 48094",
+              "html": "P.O. Box 173, Washington, MI 48094"
+            },
+            {
+              "type": "p",
+              "text": "Phone: (586) 786-6234",
+              "html": "Phone: (586) 786-6234"
+            },
+            {
+              "type": "p",
+              "text": "Fax: (586) 207-1520",
+              "html": "Fax: (586) 207-1520"
+            },
+            {
+              "type": "p",
+              "text": "tricountyaquatics@gmail.com",
+              "html": "<a href=\"mailto:tricountyaquatics@gmail.com\">tricountyaquatics@gmail.com</a>",
+              "links": [
+                {
+                  "text": "tricountyaquatics@gmail.com",
+                  "href": "mailto:tricountyaquatics@gmail.com"
+                }
+              ]
+            },
+            {
+              "type": "p",
+              "text": "Join our mailing list to receive treatment specials, promotions, and company updates.",
+              "html": "Join our mailing list to receive treatment specials, promotions, and company updates."
+            },
+            {
+              "type": "img",
+              "src": "https://tricountyaquatics.com/wp-content/uploads/2018/11/unnamed-1.png",
+              "alt": "",
+              "w": 0,
+              "h": 0
+            },
+            {
+              "type": "form",
+              "id": "",
+              "action": "https://www.tricountyaquatics.com/contact-us/"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        },
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/contact-us/",
+          "method": "post",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "et_pb_contact_name_0",
+              "id": "et_pb_contact_name_0",
+              "placeholder": "Name",
+              "required": false,
+              "label": "Name"
+            },
+            {
+              "tag": "input",
+              "type": "text",
+              "name": "et_pb_contact_email_0",
+              "id": "et_pb_contact_email_0",
+              "placeholder": "Email Address",
+              "required": false,
+              "label": "Email Address"
+            },
+            {
+              "tag": "textarea",
+              "type": "textarea",
+              "name": "et_pb_contact_message_0",
+              "id": "et_pb_contact_message_0",
+              "placeholder": "Message",
+              "required": false,
+              "label": "Message"
+            },
+            {
+              "tag": "select",
+              "type": "select-one",
+              "name": "et_pb_contact_how_did_you_hear_about_us?_0",
+              "id": "et_pb_contact_how_did_you_hear_about_us?_0",
+              "placeholder": "",
+              "required": false,
+              "label": "How Did You Hear About Us?",
+              "options": [
+                {
+                  "value": "",
+                  "text": "How Did You Hear About Us?"
+                },
+                {
+                  "value": "Word of Mouth",
+                  "text": "Word of Mouth"
+                },
+                {
+                  "value": "Social Media",
+                  "text": "Social Media"
+                },
+                {
+                  "value": "Advertisement",
+                  "text": "Advertisement"
+                },
+                {
+                  "value": "Google search",
+                  "text": "Google search"
+                },
+                {
+                  "value": "Saw your business in person",
+                  "text": "Saw your business in person"
+                },
+                {
+                  "value": "Local community group (Facebook groups, etc.)",
+                  "text": "Local community group (Facebook groups, etc.)"
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "type": "submit",
+              "name": "et_builder_submit_button",
+              "id": "",
+              "placeholder": "",
+              "required": false,
+              "label": "",
+              "text": "SEND MESSAGE"
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "text": "Designed by Elegant Themes | Powered by WordPress",
+        "links": [
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "https://www.tricountyaquatics.com/feed/"
+          },
+          {
+            "text": "Elegant Themes",
+            "title": "Premium WordPress Themes",
+            "cls": "",
+            "href": "http://www.elegantthemes.com"
+          },
+          {
+            "text": "WordPress",
+            "title": "",
+            "cls": "",
+            "href": "http://www.wordpress.org"
+          }
+        ]
+      }
+    },
+    "diy-products": {
+      "url": "https://www.tricountyaquatics.com/diy-products/",
+      "meta": {
+        "title": "DIY Products | Tri-County Aquatics™ Inc.",
+        "description": "Looking for DIY solutions to a cleaner & healthier pond? Visit our online store and have the best quality brand name products shipped directly to your door.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "DIY Products | Tri-County Aquatics™ Inc.",
+          "og:description": "Looking for DIY solutions to a cleaner & healthier pond? Visit our online store and have the best quality brand name products shipped directly to your door.",
+          "og:url": "https://www.tricountyaquatics.com/diy-products/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2019-05-08T11:54:59+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [
+        {
+          "index": 0,
+          "classes": "et_pb_section et_pb_section_0 et_pb_with_background et_section_regular et_had_animation",
+          "bg": "url(\"https://tricountyaquatics.com/wp-content/uploads/2018/04/geometric-bg-overlay-01.jpg\"), linear-gradient(135deg, rgb(12, 113, 195) 0%, rgb(4, 226, 212) 100%)",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "blocks": [
+            {
+              "type": "h1",
+              "text": "DIY Products",
+              "html": "DIY Products"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "classes": "et_pb_section et_pb_section_1 et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(255, 255, 255)",
+          "blocks": [
+            {
+              "type": "h3",
+              "text": "Looking for top quality name brand products for DIY pond & lake maintenance? Shop our affiliated online store for the best products and prices!",
+              "html": "<strong>Looking for top quality name brand products for DIY pond &amp; lake maintenance? Shop our affiliated online store for the best products and prices!</strong>"
+            },
+            {
+              "type": "p",
+              "text": "OR",
+              "html": "<strong></strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;<strong>OR</strong>"
+            },
+            {
+              "type": "h3",
+              "text": "Stop into our retail store.",
+              "html": "<strong>Stop into our retail store.&nbsp;</strong>"
+            },
+            {
+              "type": "h3",
+              "text": "located at:  56828 Mound Road",
+              "html": "<strong>located at:&nbsp; 56828 Mound Road&nbsp;</strong>"
+            },
+            {
+              "type": "h3",
+              "text": "Shelby Township, MI",
+              "html": "<strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Shelby Township, MI&nbsp;</strong>"
+            },
+            {
+              "type": "h3",
+              "text": "Phone: 800-527-9420",
+              "html": "<strong>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Phone: 800-527-9420</strong>"
+            },
+            {
+              "type": "button",
+              "text": "Shop Online Now",
+              "href": "https://thepondshop.com/"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "classes": "et_pb_section et_pb_section_2 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(32, 35, 50)",
+          "blocks": [
+            {
+              "type": "h2",
+              "text": "Ready To Get Started?",
+              "html": "Ready To Get Started?"
+            },
+            {
+              "type": "button",
+              "text": "CONTACT US TODAY",
+              "href": "https://www.tricountyaquatics.com/contact-us/"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "text": "Designed by Elegant Themes | Powered by WordPress",
+        "links": [
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "https://www.tricountyaquatics.com/feed/"
+          },
+          {
+            "text": "Elegant Themes",
+            "title": "Premium WordPress Themes",
+            "cls": "",
+            "href": "http://www.elegantthemes.com"
+          },
+          {
+            "text": "WordPress",
+            "title": "",
+            "cls": "",
+            "href": "http://www.wordpress.org"
+          }
+        ]
+      }
+    },
+    "customer-portal": {
+      "url": "https://www.tricountyaquatics.com/customer-portal/",
+      "meta": {
+        "title": "Customer Portal | Tri-County Aquatics™ Inc.",
+        "description": "For up to date information regarding upcoming service dates, invoices or to schedule additional services, our customer portal is here for your convenience.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "Customer Portal | Tri-County Aquatics™ Inc.",
+          "og:description": "For up to date information regarding upcoming service dates, invoices or to schedule additional services, our customer portal is here for your convenience.",
+          "og:url": "https://www.tricountyaquatics.com/customer-portal/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2023-01-31T18:30:10+00:00"
+        }
+      },
+      "nav": [
+        {
+          "label": "Home",
+          "href": "https://www.tricountyaquatics.com/",
+          "children": []
+        },
+        {
+          "label": "Services",
+          "href": "https://www.tricountyaquatics.com/services/",
+          "children": [
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=floating-fountains"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=aeration-systems"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=equipment-sales"
+            },
+            {
+              "label": "",
+              "href": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+            }
+          ]
+        },
+        {
+          "label": "About Us",
+          "href": "https://www.tricountyaquatics.com/about-us/",
+          "children": []
+        },
+        {
+          "label": "Contact Us",
+          "href": "https://www.tricountyaquatics.com/contact-us/",
+          "children": []
+        },
+        {
+          "label": "Customer Portal",
+          "href": "https://www.tricountyaquatics.com/customer-portal/",
+          "children": []
+        },
+        {
+          "label": "DIY Products",
+          "href": "https://www.tricountyaquatics.com/diy-products/",
+          "children": []
+        }
+      ],
+      "logo": {
+        "src": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png",
+        "alt": "Tri-County Aquatics™ Inc.",
+        "w": 433,
+        "h": 92
+      },
+      "topHeader": "",
+      "headerText": "Home\nServices\nAbout Us\nContact Us\nCustomer Portal\nDIY Products",
+      "sections": [
+        {
+          "index": 0,
+          "classes": "et_pb_section et_pb_section_0 et_pb_with_background et_section_regular et_had_animation",
+          "bg": "url(\"https://tricountyaquatics.com/wp-content/uploads/2018/04/geometric-bg-overlay-01.jpg\"), linear-gradient(135deg, rgb(12, 113, 195) 0%, rgb(4, 226, 212) 100%)",
+          "bgColor": "rgba(0, 0, 0, 0)",
+          "blocks": [
+            {
+              "type": "h1",
+              "text": "Customer Portal",
+              "html": "Customer Portal"
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "classes": "et_pb_section et_pb_section_1 et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(255, 255, 255)",
+          "blocks": [
+            {
+              "type": "div",
+              "text": "Access to your customer portal will allow you to view pending quotes, service contracts, active as well as past invoices, make safe and secure payments, send and approve work orders as well as accurately track our past and upcoming services.",
+              "html": "Access to your customer portal will allow you to view pending quotes, service contracts, active as well as past invoices, make safe and secure payments, send and approve work orders as well as accurately track our past and upcoming services."
+            },
+            {
+              "type": "button",
+              "text": "Access Customer Portal",
+              "href": "https://clienthub.getjobber.com/client_hubs/7bb911b2-6943-47d5-af56-3e0ab447a4f2/login/new"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "classes": "et_pb_section et_pb_section_2 et_pb_with_background et_section_regular",
+          "bg": "none",
+          "bgColor": "rgb(32, 35, 50)",
+          "blocks": [
+            {
+              "type": "h2",
+              "text": "Ready To Get Started?",
+              "html": "Ready To Get Started?"
+            },
+            {
+              "type": "button",
+              "text": "CONTACT US TODAY",
+              "href": "https://www.tricountyaquatics.com/contact-us/"
+            }
+          ]
+        }
+      ],
+      "forms": [
+        {
+          "id": "",
+          "action": "https://www.tricountyaquatics.com/",
+          "method": "get",
+          "fields": [
+            {
+              "tag": "input",
+              "type": "search",
+              "name": "s",
+              "id": "",
+              "placeholder": "Search …",
+              "required": false,
+              "label": ""
+            }
+          ]
+        }
+      ],
+      "footer": {
+        "text": "Designed by Elegant Themes | Powered by WordPress",
+        "links": [
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "#"
+          },
+          {
+            "text": "",
+            "title": "",
+            "cls": "icon",
+            "href": "https://www.tricountyaquatics.com/feed/"
+          },
+          {
+            "text": "Elegant Themes",
+            "title": "Premium WordPress Themes",
+            "cls": "",
+            "href": "http://www.elegantthemes.com"
+          },
+          {
+            "text": "WordPress",
+            "title": "",
+            "cls": "",
+            "href": "http://www.wordpress.org"
+          }
+        ]
+      }
+    }
+  }
+}

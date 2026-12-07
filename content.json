@@ -1,0 +1,537 @@
+{
+  "site": {
+    "name": "Tri-County Aquatics™ Inc.",
+    "live": "https://www.tricountyaquatics.com",
+    "logo": {
+      "src": "/assets/logo.png",
+      "alt": "Tri-County Aquatics™ Inc.",
+      "width": 433,
+      "height": 92,
+      "source": "https://tricountyaquatics.com/wp-content/uploads/2018/04/logo.png"
+    }
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "live": "https://www.tricountyaquatics.com/",
+      "href": "/"
+    },
+    {
+      "label": "Services",
+      "live": "https://www.tricountyaquatics.com/services/",
+      "children": [
+        {
+          "label": "Lake & Pond Management",
+          "live": "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control"
+        },
+        {
+          "label": "Invasive Vegetation Control",
+          "live": "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control"
+        },
+        {
+          "label": "Aerial Surveys & Mapping",
+          "live": "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping"
+        },
+        {
+          "label": "Brush Mowing Services",
+          "live": "https://www.tricountyaquatics.com/?project=aquatic-mowing"
+        },
+        {
+          "label": "Floating Fountains",
+          "live": "https://www.tricountyaquatics.com/?project=floating-fountains"
+        },
+        {
+          "label": "Aeration Systems",
+          "live": "https://www.tricountyaquatics.com/?project=aeration-systems"
+        },
+        {
+          "label": "Equipment Maintenance Services",
+          "live": "https://www.tricountyaquatics.com/?project=equipment-sales"
+        },
+        {
+          "label": "Service Equipment",
+          "live": "https://www.tricountyaquatics.com/?project=water-quality-testing"
+        }
+      ],
+      "href": "/services/"
+    },
+    {
+      "label": "About Us",
+      "live": "https://www.tricountyaquatics.com/about-us/",
+      "href": "/about-us/"
+    },
+    {
+      "label": "Contact Us",
+      "live": "https://www.tricountyaquatics.com/contact-us/",
+      "href": "/contact-us/"
+    },
+    {
+      "label": "Customer Portal",
+      "live": "https://www.tricountyaquatics.com/customer-portal/",
+      "href": "https://www.tricountyaquatics.com/customer-portal/"
+    },
+    {
+      "label": "DIY Products",
+      "live": "https://www.tricountyaquatics.com/diy-products/",
+      "href": "/diy-products/"
+    }
+  ],
+  "cta": {
+    "heading": "Ready To Get Started?",
+    "label": "Contact Us Today",
+    "href": "/contact-us/",
+    "live": "https://www.tricountyaquatics.com/contact-us/"
+  },
+  "footer": {
+    "social": [
+      {
+        "network": "Facebook",
+        "href": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+        "note": "live footer pointed to #; URL taken from site metadata (article:publisher)"
+      },
+      {
+        "network": "RSS",
+        "href": "https://www.tricountyaquatics.com/feed/"
+      }
+    ],
+    "removed": [
+      "Designed by Elegant Themes | Powered by WordPress",
+      "Twitter icon (href=\"#\")",
+      "Google+ icon (href=\"#\")",
+      "Select Page (mobile menu theme text)"
+    ]
+  },
+  "pages": {
+    "home": {
+      "url": "https://www.tricountyaquatics.com/",
+      "path": "/",
+      "meta": {
+        "title": "Tri-County Aquatics™ Inc. | Pond & Lake Management Services & Supplies",
+        "description": "Professional pond and lake management services. With over 20 years of industry experience, we have the proven solutions to create the perfect pond.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "website",
+          "og:title": "Tri-County Aquatics™ Inc. | Pond & Lake Management Services & Supplies",
+          "og:description": "Professional pond and lake management services. With over 20 years of industry experience, we have the proven solutions to create the perfect pond.",
+          "og:url": "https://www.tricountyaquatics.com/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2021-06-13T20:50:56+00:00"
+        }
+      },
+      "h1": "Proven Solutions For All Your Pond, Lake and Vegetation Management Needs.",
+      "secondaryCta": {
+        "label": "View Services",
+        "href": "/services/",
+        "live": "https://tricountyaquatics.com/?page_id=166"
+      },
+      "reused": {
+        "aboutIntro": {
+          "text": "Tri-County Aquatics is a full service pond, lake and land management company, serving all of Michigan. Specializing in superior pest management programs for our client’s needs. We develop specific management programs to control nuisance aquatic vegetation, weeds and algae, non-native invasive weeds as well as terrestrial vegetation that is found in a variety of settings. Maintaining properties from small backyard farm ponds, inland lakes, canals, marinas, wetlands & marshes as well as road and trail right-of-ways. Tri-County Aquatics’ goal is to create an effective management program designed to your specific needs.",
+          "source": "https://www.tricountyaquatics.com/about-us/"
+        },
+        "license": {
+          "text": "We are licensed through the Michigan Department of Agriculture and fully insured and bonded. All of our employees are certified through the state of Michigan and have many years of experience in the pest management industry. With over 20 plus years of industry experience we have the knowledge, expertise, and proven solutions to obtain your management goals.",
+          "source": "https://www.tricountyaquatics.com/about-us/"
+        },
+        "servicesHeading": {
+          "text": "Tri-County Aquatics™ services include, but are not limited to:",
+          "source": "https://www.tricountyaquatics.com/about-us/"
+        },
+        "services": {
+          "items": [
+            {
+              "heading": "Pond & Lake Management",
+              "href": "https://tricountyaquatics.com/?project=aquatic-vegetation-control",
+              "blurb": "Tri-County Aquatics offers multiple management options, individually customized to each clients specific needs pertaining to the control of nuisance aquatic vegetation in lakes, farm ponds, retention/detention ponds, canals, marinas and many other waterways."
+            },
+            {
+              "heading": "Aeration Systems (sales, service, and installations)",
+              "href": "https://tricountyaquatics.com/?project=aeration-systems",
+              "blurb": "Tri-County Aquatics has been selling, installing, servicing and using water aeration as a management tool for many years."
+            },
+            {
+              "heading": "Floating Fountains (sales, service, and installations)",
+              "href": "https://tricountyaquatics.com/?project=floating-fountains",
+              "blurb": "Floating fountains are a great addition to any waterway. They are aesthetically appealing and are a great source of water aeration."
+            },
+            {
+              "heading": "Aquatic Vegetation Mowing",
+              "href": "https://tricountyaquatics.com/?project=aquatic-mowing",
+              "blurb": "We have the ability to access wet or soft soil areas, such as ditch lines, retention & detention ponds and wetland or marsh areas, with little ground disruption to control excessive vegetation."
+            },
+            {
+              "heading": "Invasive Vegetation Control",
+              "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control",
+              "blurb": "Tri-County Aquatics is on the forefront of successful integration of effective vegetation management programs. We consistently work directly with entities that range from private landowners, land managers, local municipalities and state agencies to control invasive vegetation."
+            },
+            {
+              "heading": "Aerial Surveys & Mapping",
+              "href": "https://tricountyaquatics.com/?project=aerial-surveys-mapping",
+              "blurb": "Using drone technology we are able to get a bird’s eye view of treatment sites. This aids in properly identifying target plant species, which creates an accurate assessment for the proper control of nuisance vegetation."
+            },
+            {
+              "heading": "Fountain Maintenance Services",
+              "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control",
+              "blurb": "Tri-County Aquatics not only offers waterway management solutions, but also a wide range of equipment management services. This includes sales, installation, removal, summer and winter maintenance programs, cleaning, storage and full service repairs."
+            },
+            {
+              "heading": "Service Equipment",
+              "href": "https://tricountyaquatics.com/?project=water-quality-testing",
+              "blurb": "Tri-County Aquatics continually makes investments in top of the line equipment, training and education. This enables us to consistently offer the most effective and efficient management programs to our customers."
+            }
+          ],
+          "source": "https://www.tricountyaquatics.com/about-us/"
+        }
+      },
+      "organizations": {
+        "text": "Tri-County Aquatics, Inc is a long time member of the following industry organizations:",
+        "image": {
+          "src": "/assets/Organizations.jpg",
+          "alt": "",
+          "width": 2700,
+          "height": 278,
+          "source": "https://www.tricountyaquatics.com/wp-content/uploads/2018/11/Organizations.jpg"
+        }
+      },
+      "photos": [
+        {
+          "src": "/assets/TCA-Banner-3.png",
+          "alt": "",
+          "width": 1010,
+          "height": 360,
+          "source": "https://www.tricountyaquatics.com/wp-content/uploads/2019/03/TCA-Banner-3.png",
+          "note": "homepage slider image (fountain); live alt is none (CSS background)"
+        },
+        {
+          "src": "/assets/TCA-Banner-2.png",
+          "alt": "",
+          "width": 1010,
+          "height": 360,
+          "source": "https://www.tricountyaquatics.com/wp-content/uploads/2019/03/TCA-Banner-2.png",
+          "note": "homepage slider image (amphibious mower); live alt is none (CSS background)"
+        }
+      ],
+      "omittedPhotos": [
+        {
+          "source": "https://www.tricountyaquatics.com/wp-content/uploads/2019/03/TCA-Banner-1.png",
+          "why": "shows spray application from a boat (INDUSTRY_NOTES)"
+        }
+      ]
+    },
+    "services": {
+      "url": "https://www.tricountyaquatics.com/services/",
+      "path": "/services/",
+      "meta": {
+        "title": "Professional Pond & Lake Management Services | Tri-County Aquatics™ Inc.",
+        "description": "Tri-County Aquatics™ is a full service pond & lake management company, offering proven solutions to create a clean and clear aquatic environment.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "Professional Pond & Lake Management Services | Tri-County Aquatics™ Inc.",
+          "og:description": "Tri-County Aquatics™ is a full service pond & lake management company, offering proven solutions to create a clean and clear aquatic environment.",
+          "og:url": "https://www.tricountyaquatics.com/services/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2019-05-08T12:11:02+00:00"
+        }
+      },
+      "h1": "Services",
+      "h1Source": "WP REST API /wp-json/wp/v2/pages/166 (live page fails to render past the header)",
+      "portfolio": [
+        {
+          "title": "Lake & Pond Management",
+          "href": "https://www.tricountyaquatics.com/project/lake-pond-management/",
+          "slug": "lake-pond-management",
+          "image": null,
+          "illustration": "lake-pond-management"
+        },
+        {
+          "title": "Invasive Vegetation Control",
+          "href": "https://www.tricountyaquatics.com/project/non-native-invasive-vegetation-control/",
+          "slug": "non-native-invasive-vegetation-control",
+          "image": null,
+          "illustration": "non-native-invasive-vegetation-control"
+        },
+        {
+          "title": "Aerial Surveys & Mapping",
+          "href": "https://www.tricountyaquatics.com/project/aerial-surveys-mapping/",
+          "slug": "aerial-surveys-mapping",
+          "image": {
+            "src": "/assets/Aerial-Surveys-Mapping.jpg",
+            "alt": "Aerial_Surveys_&_Mapping_Services",
+            "width": 295,
+            "height": 300
+          },
+          "illustration": null
+        },
+        {
+          "title": "Brush Mowing Services",
+          "href": "https://www.tricountyaquatics.com/project/aquatic-vegetation-mowing/",
+          "slug": "aquatic-vegetation-mowing",
+          "image": null,
+          "illustration": "aquatic-vegetation-mowing"
+        },
+        {
+          "title": "Floating Fountains",
+          "href": "https://www.tricountyaquatics.com/project/floating-fountains/",
+          "slug": "floating-fountains",
+          "image": {
+            "src": "/assets/Flouting-Fountains.jpg",
+            "alt": "Flouting_Fountains_Services",
+            "width": 295,
+            "height": 300
+          },
+          "illustration": null
+        },
+        {
+          "title": "Aeration Systems",
+          "href": "https://www.tricountyaquatics.com/project/aeration-systems/",
+          "slug": "aeration-systems",
+          "image": {
+            "src": "/assets/Aeration-Systems.jpg",
+            "alt": "Aeration_System_Services",
+            "width": 295,
+            "height": 300
+          },
+          "illustration": null
+        },
+        {
+          "title": "Equipment Maintenance Services",
+          "href": "https://www.tricountyaquatics.com/project/equipment-maintenance-services/",
+          "slug": "equipment-maintenance-services",
+          "image": {
+            "src": "/assets/On-Site-Services.jpg",
+            "alt": "Equipment_Maintenace_Services",
+            "width": 295,
+            "height": 300
+          },
+          "illustration": null
+        },
+        {
+          "title": "Service Equipment",
+          "href": "https://www.tricountyaquatics.com/project/service-equipment/",
+          "slug": "service-equipment",
+          "image": null,
+          "illustration": "service-equipment"
+        }
+      ]
+    },
+    "about-us": {
+      "url": "https://www.tricountyaquatics.com/about-us/",
+      "path": "/about-us/",
+      "meta": {
+        "title": "About Us | Tri-County Aquatics™ Inc.",
+        "description": "We are a full service pond, lake and land management company. Specializing in proven solutions for all your pond and lake management needs.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "About Us | Tri-County Aquatics™ Inc.",
+          "og:description": "We are a full service pond, lake and land management company. Specializing in proven solutions for all your pond and lake management needs.",
+          "og:url": "https://www.tricountyaquatics.com/about-us/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2023-01-31T18:20:06+00:00"
+        }
+      },
+      "h1": "About Us",
+      "intro": "Tri-County Aquatics is a full service pond, lake and land management company, serving all of Michigan. Specializing in superior pest management programs for our client’s needs. We develop specific management programs to control nuisance aquatic vegetation, weeds and algae, non-native invasive weeds as well as terrestrial vegetation that is found in a variety of settings. Maintaining properties from small backyard farm ponds, inland lakes, canals, marinas, wetlands & marshes as well as road and trail right-of-ways. Tri-County Aquatics’ goal is to create an effective management program designed to your specific needs.",
+      "license": "We are licensed through the Michigan Department of Agriculture and fully insured and bonded. All of our employees are certified through the state of Michigan and have many years of experience in the pest management industry. With over 20 plus years of industry experience we have the knowledge, expertise, and proven solutions to obtain your management goals.",
+      "image": {
+        "src": "/assets/20066690_485027821843483_1901631920316350464_n.jpg",
+        "alt": "",
+        "width": 1080,
+        "height": 1080
+      },
+      "servicesHeading": "Tri-County Aquatics™ services include, but are not limited to:",
+      "services": [
+        {
+          "heading": "Pond & Lake Management",
+          "href": "https://tricountyaquatics.com/?project=aquatic-vegetation-control",
+          "blurb": "Tri-County Aquatics offers multiple management options, individually customized to each clients specific needs pertaining to the control of nuisance aquatic vegetation in lakes, farm ponds, retention/detention ponds, canals, marinas and many other waterways."
+        },
+        {
+          "heading": "Aeration Systems (sales, service, and installations)",
+          "href": "https://tricountyaquatics.com/?project=aeration-systems",
+          "blurb": "Tri-County Aquatics has been selling, installing, servicing and using water aeration as a management tool for many years."
+        },
+        {
+          "heading": "Floating Fountains (sales, service, and installations)",
+          "href": "https://tricountyaquatics.com/?project=floating-fountains",
+          "blurb": "Floating fountains are a great addition to any waterway. They are aesthetically appealing and are a great source of water aeration."
+        },
+        {
+          "heading": "Aquatic Vegetation Mowing",
+          "href": "https://tricountyaquatics.com/?project=aquatic-mowing",
+          "blurb": "We have the ability to access wet or soft soil areas, such as ditch lines, retention & detention ponds and wetland or marsh areas, with little ground disruption to control excessive vegetation."
+        },
+        {
+          "heading": "Invasive Vegetation Control",
+          "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control",
+          "blurb": "Tri-County Aquatics is on the forefront of successful integration of effective vegetation management programs. We consistently work directly with entities that range from private landowners, land managers, local municipalities and state agencies to control invasive vegetation."
+        },
+        {
+          "heading": "Aerial Surveys & Mapping",
+          "href": "https://tricountyaquatics.com/?project=aerial-surveys-mapping",
+          "blurb": "Using drone technology we are able to get a bird’s eye view of treatment sites. This aids in properly identifying target plant species, which creates an accurate assessment for the proper control of nuisance vegetation."
+        },
+        {
+          "heading": "Fountain Maintenance Services",
+          "href": "https://tricountyaquatics.com/?project=non-native-invasive-vegetation-control",
+          "blurb": "Tri-County Aquatics not only offers waterway management solutions, but also a wide range of equipment management services. This includes sales, installation, removal, summer and winter maintenance programs, cleaning, storage and full service repairs."
+        },
+        {
+          "heading": "Service Equipment",
+          "href": "https://tricountyaquatics.com/?project=water-quality-testing",
+          "blurb": "Tri-County Aquatics continually makes investments in top of the line equipment, training and education. This enables us to consistently offer the most effective and efficient management programs to our customers."
+        }
+      ]
+    },
+    "contact-us": {
+      "url": "https://www.tricountyaquatics.com/contact-us/",
+      "path": "/contact-us/",
+      "meta": {
+        "title": "Contact Tri-County Aquatics™ Inc.",
+        "description": "For questions regarding services for your pond or lake management needs, contact us today. Serving Michigan for over 22 years.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "Contact Tri-County Aquatics™ Inc.",
+          "og:description": "For questions regarding services for your pond or lake management needs, contact us today. Serving Michigan for over 22 years.",
+          "og:url": "https://www.tricountyaquatics.com/contact-us/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2026-04-12T15:12:38+00:00"
+        }
+      },
+      "h1": "Contact Us",
+      "company": "Tri-County Aquatics™, Inc.",
+      "lines": [
+        "Pond & Lake Management",
+        "P.O. Box 173, Washington, MI 48094",
+        "Phone: (586) 786-6234",
+        "Fax: (586) 207-1520"
+      ],
+      "email": "tricountyaquatics@gmail.com",
+      "mailingList": "Join our mailing list to receive treatment specials, promotions, and company updates.",
+      "brokenImage": "https://www.tricountyaquatics.com/wp-content/uploads/2018/11/unnamed-1.png",
+      "form": {
+        "action": null,
+        "todo": "TODO(endpoint): live form posts to https://www.tricountyaquatics.com/contact-us/ via Divi contact module; wire to a real endpoint before launch",
+        "fields": [
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "et_pb_contact_name_0",
+            "id": "et_pb_contact_name_0",
+            "placeholder": "Name",
+            "required": false,
+            "label": "Name"
+          },
+          {
+            "tag": "input",
+            "type": "text",
+            "name": "et_pb_contact_email_0",
+            "id": "et_pb_contact_email_0",
+            "placeholder": "Email Address",
+            "required": false,
+            "label": "Email Address"
+          },
+          {
+            "tag": "textarea",
+            "type": "textarea",
+            "name": "et_pb_contact_message_0",
+            "id": "et_pb_contact_message_0",
+            "placeholder": "Message",
+            "required": false,
+            "label": "Message"
+          },
+          {
+            "tag": "select",
+            "type": "select-one",
+            "name": "et_pb_contact_how_did_you_hear_about_us?_0",
+            "id": "et_pb_contact_how_did_you_hear_about_us?_0",
+            "placeholder": "",
+            "required": false,
+            "label": "How Did You Hear About Us?",
+            "options": [
+              {
+                "value": "",
+                "text": "How Did You Hear About Us?"
+              },
+              {
+                "value": "Word of Mouth",
+                "text": "Word of Mouth"
+              },
+              {
+                "value": "Social Media",
+                "text": "Social Media"
+              },
+              {
+                "value": "Advertisement",
+                "text": "Advertisement"
+              },
+              {
+                "value": "Google search",
+                "text": "Google search"
+              },
+              {
+                "value": "Saw your business in person",
+                "text": "Saw your business in person"
+              },
+              {
+                "value": "Local community group (Facebook groups, etc.)",
+                "text": "Local community group (Facebook groups, etc.)"
+              }
+            ]
+          }
+        ],
+        "submit": "Send Message"
+      }
+    },
+    "diy-products": {
+      "url": "https://www.tricountyaquatics.com/diy-products/",
+      "path": "/diy-products/",
+      "meta": {
+        "title": "DIY Products | Tri-County Aquatics™ Inc.",
+        "description": "Looking for DIY solutions to a cleaner & healthier pond? Visit our online store and have the best quality brand name products shipped directly to your door.",
+        "og": {
+          "og:locale": "en_US",
+          "og:type": "article",
+          "og:title": "DIY Products | Tri-County Aquatics™ Inc.",
+          "og:description": "Looking for DIY solutions to a cleaner & healthier pond? Visit our online store and have the best quality brand name products shipped directly to your door.",
+          "og:url": "https://www.tricountyaquatics.com/diy-products/",
+          "og:site_name": "Tri-County Aquatics™ Inc.",
+          "article:publisher": "https://www.facebook.com/Tri-County-Aquatics-Inc-121291851232349/",
+          "article:modified_time": "2019-05-08T11:54:59+00:00"
+        }
+      },
+      "h1": "DIY Products",
+      "lead": "Looking for top quality name brand products for DIY pond & lake maintenance? Shop our affiliated online store for the best products and prices!",
+      "or": "OR",
+      "store": [
+        "Stop into our retail store.",
+        "located at:  56828 Mound Road",
+        "Shelby Township, MI",
+        "Phone: 800-527-9420"
+      ],
+      "shop": {
+        "label": "Shop Online Now",
+        "href": "https://thepondshop.com/"
+      }
+    }
+  },
+  "notBuilt": {
+    "customer-portal": "https://www.tricountyaquatics.com/customer-portal/",
+    "serviceDetails": [
+      "https://www.tricountyaquatics.com/?project=aquatic-vegetation-control",
+      "https://www.tricountyaquatics.com/?project=non-native-invasive-vegetation-control",
+      "https://www.tricountyaquatics.com/?project=aerial-surveys-mapping",
+      "https://www.tricountyaquatics.com/?project=aquatic-mowing",
+      "https://www.tricountyaquatics.com/?project=floating-fountains",
+      "https://www.tricountyaquatics.com/?project=aeration-systems",
+      "https://www.tricountyaquatics.com/?project=equipment-sales",
+      "https://www.tricountyaquatics.com/?project=water-quality-testing"
+    ]
+  }
+}

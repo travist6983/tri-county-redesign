@@ -1,0 +1,13 @@
+node_modules
+dist
+recon/node_modules
+src/index.html
+src/*/index.html
+.DS_Store
+# heavy crawl artifacts and media (regenerable via recon/ and qa/ scripts)
+recon/raw
+recon/shots
+recon/assets
+qa/shots
+qa/video/*.gif
+qa/video/*.webm

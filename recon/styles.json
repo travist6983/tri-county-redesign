@@ -1,0 +1,218 @@
+{
+  "colors": [
+    [
+      "color|rgb(102, 102, 102)",
+      375
+    ],
+    [
+      "borderTopColor|rgb(102, 102, 102)",
+      361
+    ],
+    [
+      "color|rgb(0, 0, 0)",
+      108
+    ],
+    [
+      "borderTopColor|rgb(0, 0, 0)",
+      92
+    ],
+    [
+      "color|rgba(0, 0, 0, 0.6)",
+      78
+    ],
+    [
+      "borderTopColor|rgba(0, 0, 0, 0.6)",
+      78
+    ],
+    [
+      "color|rgb(255, 255, 255)",
+      51
+    ],
+    [
+      "borderTopColor|rgb(255, 255, 255)",
+      47
+    ],
+    [
+      "borderTopColor|rgb(46, 163, 242)",
+      43
+    ],
+    [
+      "borderTopColor|rgb(51, 51, 51)",
+      42
+    ],
+    [
+      "color|rgb(46, 163, 242)",
+      39
+    ],
+    [
+      "backgroundColor|rgb(255, 255, 255)",
+      34
+    ],
+    [
+      "color|rgb(51, 51, 51)",
+      25
+    ],
+    [
+      "borderTopColor|rgb(61, 114, 231)",
+      13
+    ],
+    [
+      "backgroundColor|rgb(34, 34, 34)",
+      5
+    ],
+    [
+      "backgroundColor|rgba(0, 0, 0, 0.32)",
+      5
+    ],
+    [
+      "backgroundColor|rgb(32, 35, 50)",
+      4
+    ],
+    [
+      "color|rgb(61, 114, 231)",
+      4
+    ],
+    [
+      "color|rgb(153, 153, 153)",
+      4
+    ],
+    [
+      "backgroundColor|rgb(248, 251, 254)",
+      3
+    ],
+    [
+      "backgroundColor|rgb(12, 113, 195)",
+      3
+    ],
+    [
+      "borderTopColor|rgb(12, 113, 195)",
+      3
+    ],
+    [
+      "borderTopColor|rgb(187, 187, 187)",
+      3
+    ],
+    [
+      "backgroundColor|rgba(255, 255, 255, 0.5)",
+      2
+    ],
+    [
+      "color|rgb(149, 155, 175)",
+      2
+    ],
+    [
+      "borderTopColor|rgb(149, 155, 175)",
+      2
+    ],
+    [
+      "borderTopColor|rgba(51, 51, 51, 0.1)",
+      1
+    ],
+    [
+      "color|rgb(83, 91, 124)",
+      1
+    ],
+    [
+      "borderTopColor|rgb(83, 91, 124)",
+      1
+    ],
+    [
+      "borderTopColor|rgb(153, 153, 153)",
+      1
+    ],
+    [
+      "backgroundColor|rgb(61, 114, 231)",
+      1
+    ]
+  ],
+  "fonts": [
+    [
+      "\"Open Sans\", Arial, sans-serif|600|14px|A",
+      36
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|700|14px|A",
+      11
+    ],
+    [
+      "ETmodules|400|32px|SPAN",
+      8
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|500|18px|P",
+      7
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|500|16px|P",
+      7
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|700|18px|A",
+      6
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|700|35px|H2",
+      5
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|700|22px|STRONG",
+      5
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|800|13px|A",
+      4
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|700|45px|H1",
+      4
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|500|14px|A",
+      3
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|500|20px|A",
+      2
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|600|18px|A",
+      2
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|700|14px|STRONG",
+      2
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|800|32px|H1",
+      1
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|600|16px|DIV",
+      1
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|600|16px|P",
+      1
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|500|22px|H3",
+      1
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|500|18px|A",
+      1
+    ],
+    [
+      "\"Nunito Sans\", Helvetica, Arial, Lucida, sans-serif|800|13px|BUTTON",
+      1
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|600|14px|DIV",
+      1
+    ],
+    [
+      "\"Open Sans\", Arial, sans-serif|500|19px|A",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "path": "/",
+    "ok": true,
+    "checkedStrings": 38,
+    "checkedLinks": 26,
+    "missing": [],
+    "missingLinks": [],
+    "bannedFound": [],
+    "h1s": 1,
+    "imgsNoAlt": 0,
+    "formActions": []
+  },
+  {
+    "path": "/services/",
+    "ok": true,
+    "checkedStrings": 25,
+    "checkedLinks": 25,
+    "missing": [],
+    "missingLinks": [],
+    "bannedFound": [],
+    "h1s": 1,
+    "imgsNoAlt": 0,
+    "formActions": []
+  },
+  {
+    "path": "/about-us/",
+    "ok": true,
+    "checkedStrings": 36,
+    "checkedLinks": 25,
+    "missing": [],
+    "missingLinks": [],
+    "bannedFound": [],
+    "h1s": 1,
+    "imgsNoAlt": 0,
+    "formActions": []
+  },
+  {
+    "path": "/contact-us/",
+    "ok": true,
+    "checkedStrings": 35,
+    "checkedLinks": 18,
+    "missing": [],
+    "missingLinks": [],
+    "bannedFound": [],
+    "h1s": 1,
+    "imgsNoAlt": 0,
+    "formActions": [
+      null
+    ]
+  },
+  {
+    "path": "/diy-products/",
+    "ok": true,
+    "checkedStrings": 24,
+    "checkedLinks": 18,
+    "missing": [],
+    "missingLinks": [],
+    "bannedFound": [],
+    "h1s": 1,
+    "imgsNoAlt": 0,
+    "formActions": []
+  }
+]
