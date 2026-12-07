@@ -17,3 +17,9 @@ npm run content   # re-extract content.json from recon/ crawl data
 - `qa/` QA scripts, screenshots, Lighthouse JSON, recordings
 
 Docs: SITEMAP.md, COPY_FLAGS.md, RESEARCH.md, STORY_OPTIONS.md, STORYBOARD.md, QA.md, design-tokens.json.
+
+## Live demo (GitHub Pages)
+
+https://travist6983.github.io/tri-county-redesign/ (served from the `gh-pages` branch, marked noindex).
+
+To redeploy: `npm run build:pages`, then push the contents of `dist/` to the `gh-pages` branch.
